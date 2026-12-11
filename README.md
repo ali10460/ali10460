@@ -4,7 +4,7 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&pause=1200&color=F5D77A&center=true&vCenter=true&width=900&lines=Welcome+to+my+GitHub+Profile;MERN+Stack+Developer;Exploring+Machine+Learning;Building+Real+World+Projects;Always+Learning+Something+New" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&pause=1200&color=F5D77A&center=true&vCenter=true&width=900&lines=Welcome+to+my+GitHub+Profile;Exploring+Machine+Learning;Building+Real+World+Projects;Always+Learning+Something+New" alt="Typing SVG" />
 
 <br/><br/>
 
@@ -40,9 +40,9 @@
 ## 🧠 Currently Learning
 
 - Machine Learning
-- Python for Data Science
 - Django
-- Node.js & Express
+- Scikit-learn
+
 
 ---
 
