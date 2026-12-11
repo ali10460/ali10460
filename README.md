@@ -10,7 +10,7 @@
 
 <!-- ANIMATED TEXT -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=21&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&height=55&lines=Welcome+to+my+GitHub;MERN+Stack+Developer;Exploring+Machine+Learning;Building+Real+World+Projects;Always+Learning+Something+New" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=21&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&height=55&lines=Welcome+to+my+GitHub;Exploring+Machine+Learning;Building+Real+World+Projects;Always+Learning+Something+New" alt="Typing SVG"/>
 </p>
 
 <!-- TECHNOLOGY BADGES -->
