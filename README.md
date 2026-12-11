@@ -1,7 +1,7 @@
 
 <!-- HEADER -->
 <p align="center">
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rounded&color=0:090909,50:292524,100:443719&height=200&text=Ali%20Reza%20Daneshyar&fontSize=45&fontColor=F5D77A&fontAlignY=40&desc=Software%Development%20$%20Machine%20Larning&descSize=19&descAlignY=65&animation=fadeIn"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rounded&color=0:090909,50:292524,100:443719&height=200&text=Ali%20Reza%20Daneshyar&fontSize=45&fontColor=F5D77A&fontAlignY=40&desc=Software%Development%2026%20Machine%20Larning&descSize=19&descAlignY=65&animation=fadeIn"/>
 
 
 
