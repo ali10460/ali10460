@@ -1,8 +1,10 @@
 
 <!-- HEADER -->
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=rounded&color=0:090909,50:292524,100:443719&height=220&text=Ali%20Reza%20Daneshyar&fontSize=45&fontColor=F5D77A&fontAlignY=35&desc=━━━━━━━━━━━━━━━━-nl-Software%20Developer%20%7C%20AI%20%26%20Machine%20Learning&descSize=20&descAlignY=60&animation=fadeIn" alt="Black and Gold Banner"/>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rounded&color=0:090909,50:292524,100:443719&height=220&text=Ali%20Reza%20Daneshyar&fontSize=45&fontColor=F5D77A&fontAlignY=40&desc=Software%20Developer%20%7C%20AI%20%26%20Machine%20Learning&descSize=18&descAlignY=65" alt="Ali Reza Daneshyar"/>
 </p>
+
+<hr>
 
 
 
