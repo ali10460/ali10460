@@ -4,7 +4,7 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1328,50:1D4ED8,100:0EA5E9&height=120&section=header" alt="Header"/>
 
-# Hi 👋, I'm Ali Reza Daneshyar
+# Ali Reza Daneshyar
 
 ### Software Developer | Machine Learning Enthusiast
 
