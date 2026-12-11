@@ -2,7 +2,11 @@
 <!-- HEADER -->
 <p align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rounded&color=0:090909,50:292524,100:443719&height=200&text=Ali%20Reza%20Daneshyar&fontSize=45&fontColor=F5D77A&fontAlignY=40&desc=Software%20Developer%20%7C%20Machine%20Learning%20Enthusiast&descSize=19&descAlignY=65&animation=fadeIn"/>
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=transparent&height=170&text=Ali%20Reza%20Daneshyar&fontSize=55&fontColor=F5D77A&fontAlignY=35&desc=Software%20Developer%20%7C%20Machine%20Learning%20Enthusiast&descSize=20&descAlignY=65&animation=fadeIn"/>
+</p>
+
+<p align="center">━━━━━━ ◆ ━━━━━━</p>
 
 
 
