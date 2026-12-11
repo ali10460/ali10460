@@ -1,9 +1,6 @@
 
 <!-- HEADER -->
-<p align="center">
-  <img src="./aurora.svg" width="100%" alt="Aurora Banner"/>
-</p>
-
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rounded&color=0:090909,50:292524,100:443719&height=200&text=Ali%20Reza%20Daneshyar&fontSize=45&fontColor=F5D77A&fontAlignY=40&desc=Building%20the%20Future%20Through%20Code&descSize=19&descAlignY=65&animation=fadeIn"/>
 <!-- ANIMATED TEXT -->
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=21&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&height=55&lines=Welcome+to+my+GitHub;Exploring+Machine+Learning;Building+Real+World+Projects;Always+Learning+Something+New" alt="Typing SVG"/>
