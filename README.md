@@ -43,6 +43,7 @@
 - Django
 - Scikit-learn
 - Regression
+- Working on DataWarehouse
 
 
 ---
