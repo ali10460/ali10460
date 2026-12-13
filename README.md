@@ -39,9 +39,10 @@
 
 ## 🧠 Currently Learning
 
-- Machine Learning
+- Machine Learning Algorithms
 - Django
 - Scikit-learn
+- Regression
 
 
 ---
